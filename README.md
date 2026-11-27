@@ -7,6 +7,7 @@ macOS用デスクトップアプリ
 ## ダウンロード
 
 [Aver-190.zip](https://github.com/monokano/Aver/releases/download/1.9.0/Aver-190.zip)
+<br>[更新内容](https://github.com/monokano/Aver/releases)
 
 ## 用途
 
